@@ -16,5 +16,5 @@ The following will render content in Channel Details
     * post message field
     * view memberList
 The following will render content in Thread Details
-* `/*/messages/:id
+* `/*/messages/:id`
   * comments
