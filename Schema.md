@@ -80,3 +80,13 @@
 | `message_id`  | integer  | not null, indexed  |
 | `created at`  | datetime  | not null  |
 | `updated at`  | datetime  | not null  |
+
+### `notifications`
+| column name  | datatype  | details  |
+|---|---|---|
+| `id`  | integer  | not null, primary key  |
+| `user_id`  | integer  | not null, indexed  |
+| `channel_id`  | integer  | not null, indexed  |
+| `is_muted`  | boolean  | not null  |
+| `created at`  | datetime  | not null  |
+| `updated at`  | datetime  | not null  |
