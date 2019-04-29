@@ -24,6 +24,7 @@
 | `id`  | integer  | not null, primary key  |
 | `direct_message_id`  | integer  | not null, indexed |
 | `participant_id`  | integer  | not null, indexed |
+| `is_muted`  | boolean  | not null |
 | `created at`  | datetime  | not null  |
 | `updated at`  | datetime  | not null  |
 
@@ -42,6 +43,7 @@
 | `id`  | integer  | not null, primary key  |
 | `channel_id`  | integer  | not null, indexed |
 | `subscriber_id`  | integer  | not null, indexed |
+| `is_muted`  | boolean  | not null |
 | `created at`  | datetime  | not null  |
 | `updated at`  | datetime  | not null  |
 
@@ -80,15 +82,5 @@
 | `reactor_id`  | integer  | not null, indexed  |
 | `react_id`  | integer  | not null, indexed  |
 | `message_id`  | integer  | not null, indexed  |
-| `created at`  | datetime  | not null  |
-| `updated at`  | datetime  | not null  |
-
-### `notifications`
-| column name  | datatype  | details  |
-|---|---|---|
-| `id`  | integer  | not null, primary key  |
-| `user_id`  | integer  | not null, indexed  |
-| `channel_id`  | integer  | not null, indexed  |
-| `is_muted`  | boolean  | not null  |
 | `created at`  | datetime  | not null  |
 | `updated at`  | datetime  | not null  |
