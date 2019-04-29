@@ -32,6 +32,7 @@
 |---|---|---|
 | `id`  | integer  | not null, primary key  |
 | `creator_id`  | integer  | not null, indexed |
+| `name`  | string  | not null |
 | `created at`  | datetime  | not null  |
 | `updated at`  | datetime  | not null  |
 
