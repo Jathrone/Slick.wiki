@@ -52,6 +52,7 @@
 | `sender_id`  | integer  | not null, indexed  |
 | `parent_type`  | string  | not null |
 | `parent_container_id`  | integer  | not null, indexed |
+| `body`  | text  | not null  |
 | `created at`  | datetime  | not null  |
 | `updated at`  | datetime  | not null  |
 
