@@ -43,3 +43,40 @@
 | `subscriber_id`  | integer  | not null, indexed |
 | `created at`  | datetime  | not null  |
 | `updated at`  | datetime  | not null  |
+
+### `messages`
+| column name  | datatype  | details  |
+|---|---|---|
+| `id`  | integer  | not null, primary key  |
+| `sender_id`  | integer  | not null, indexed  |
+| `parent_type`  | string  | not null |
+| `parent_container_id`  | integer  | not null, indexed |
+| `created at`  | datetime  | not null  |
+| `updated at`  | datetime  | not null  |
+
+### `starred_items`
+| column name  | datatype  | details  |
+|---|---|---|
+| `id`  | integer  | not null, primary key  |
+| `starrer_id`  | integer  | not null, indexed  |
+| `item_id`  | integer  | not null, indexed |
+| `created at`  | datetime  | not null  |
+| `updated at`  | datetime  | not null  |
+
+### `react_emojis`
+| column name  | datatype  | details  |
+|---|---|---|
+| `id`  | integer  | not null, primary key  |
+| `image_url`  | string  | not null  |
+| `created at`  | datetime  | not null  |
+| `updated at`  | datetime  | not null  |
+
+### `user_reacts`
+| column name  | datatype  | details  |
+|---|---|---|
+| `id`  | integer  | not null, primary key  |
+| `reactor_id`  | integer  | not null, indexed  |
+| `react_id`  | integer  | not null, indexed  |
+| `message_id`  | integer  | not null, indexed  |
+| `created at`  | datetime  | not null  |
+| `updated at`  | datetime  | not null  |
