@@ -30,11 +30,6 @@
         isMuted: false
       }
     },
-    currentChat: {
-      chatType: "channel",
-      chatId: 1, 
-      numSubscribers: 2
-    },
     messages: {
       1: { 
         id: 1,
@@ -52,29 +47,15 @@
         createdAt: 2019-01-01-12:12:25,
         body: "no way man you too?!?"
       }
-    },
-    starredItems: {
-      2: {
-        id: 2,
-        starrerId: 25,
-        item_id: 1
-    },
-    userReacts: {
-      1: {
-        id: 1,
-        reactorId: 11,
-        reactId: 2
-      }
-    },
-    reactEmojis: {
-      2: {
-        id: 2,
-        image_url: /assets/images/happiness.png
-      }
     }
   },
   ui: {
-    loading: true/false
+    loading: false,
+    currentChat: {
+      chatType: "channel",
+      chatId: 1, 
+      numSubscribers: 2
+    },
   },
   session: { currentUserId: 25 }
 }
