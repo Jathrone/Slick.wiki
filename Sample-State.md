@@ -57,6 +57,9 @@
       numSubscribers: 2
     },
   },
+  errors: {
+    session: []
+  },
   session: { currentUserId: 25 }
 }
 ```
