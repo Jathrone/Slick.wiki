@@ -2,10 +2,11 @@
 | column_name  | datatype  | details  |
 |---|---|---|
 | `id`  | integer  | not null, primary key  |
-| `name`  | string  | not null |
+| `name`  | string  | not null, indexed, unique |
 | `creator_email`  | string  | not null |
 | `created_at`  | datetime  | not null  |
 | `updated_at`  | datetime  | not null  |
+* index on `name, unique: true`
 
 ### `users`
 | column_name  | datatype  | details  |
