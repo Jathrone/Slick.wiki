@@ -1,10 +1,14 @@
 # HTML
 * `GET / StaticPagesController#root`
 # API endpoints
+### workspaces
+* `GET /api/workspaces/:id` get workspace details 
+* `POST /api/workspaces` create new workspace
+* `DELETE /api/workspaces/:id` delete workspace
 ### users
 * `GET /api/users/:id` see details on user
 * `DELETE /api/users/:id` delete account
-* `POST /api/users create` new user
+* `POST /api/users` create new user
 ### session
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
