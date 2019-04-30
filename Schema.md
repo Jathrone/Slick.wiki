@@ -21,6 +21,7 @@
 | `updated_at`  | datetime  | not null  |
 * `workspace_id` references `workspaces`
 * index on `[workspace_id, email], unique: true`
+* index on `email, unique: true`
 
 ### `direct_messages`
 | column_name  | datatype  | details  |
