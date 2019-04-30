@@ -13,7 +13,7 @@
 | column_name  | datatype  | details  |
 |---|---|---|
 | `id`  | integer  | not null, primary key  |
-| `creator_id`  | integer  | not null, indexed |
+| `creator_id`  | integer  | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null  |
 | `updated_at`  | datetime  | not null  |
 * `creator_id` references `users`
@@ -23,8 +23,8 @@
 | column name  | datatype  | details  |
 |---|---|---|
 | `id`  | integer  | not null, primary key  |
-| `direct_message_id`  | integer  | not null, indexed |
-| `participant_id`  | integer  | not null, indexed |
+| `direct_message_id`  | integer  | not null, indexed, foreign key |
+| `participant_id`  | integer  | not null, indexed, foreign key |
 | `is_muted`  | boolean  | not null |
 | `created_at`  | datetime  | not null  |
 | `updated_at`  | datetime  | not null  |
@@ -37,7 +37,7 @@
 | column name  | datatype  | details  |
 |---|---|---|
 | `id`  | integer  | not null, primary key  |
-| `creator_id`  | integer  | not null, indexed |
+| `creator_id`  | integer  | not null, indexed, foreign key |
 | `name`  | string  | not null |
 | `created_at`  | datetime  | not null  |
 | `updated_at`  | datetime  | not null  |
@@ -48,8 +48,8 @@
 | column name  | datatype  | details  |
 |---|---|---|
 | `id`  | integer  | not null, primary key  |
-| `channel_id`  | integer  | not null, indexed |
-| `subscriber_id`  | integer  | not null, indexed |
+| `channel_id`  | integer  | not null, indexed, foreign key |
+| `subscriber_id`  | integer  | not null, indexed, foreign key |
 | `is_muted`  | boolean  | not null |
 | `created_at`  | datetime  | not null  |
 | `updated_at`  | datetime  | not null  |
@@ -62,9 +62,9 @@
 | column name  | datatype  | details  |
 |---|---|---|
 | `id`  | integer  | not null, primary key  |
-| `sender_id`  | integer  | not null, indexed  |
+| `sender_id`  | integer  | not null, indexed, foreign key  |
 | `parent_type`  | string  | not null |
-| `parent_container_id`  | integer  | not null, indexed |
+| `parent_container_id`  | integer  | not null, indexed, foreign key |
 | `body`  | text  | not null  |
 | `created_at`  | datetime  | not null  |
 | `updated_at`  | datetime  | not null  |
