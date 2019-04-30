@@ -18,5 +18,5 @@ The following will render content in Channel Details
 The following will render content in Side Content Details
 * `/*/messages/:messageId`
   * thread-nested messages
-*`/*/details`
+* `/*/details`
   * renders channel members list
