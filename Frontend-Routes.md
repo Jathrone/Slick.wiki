@@ -15,6 +15,7 @@ The following will render content in Channel Details
     * reacts on messages/react hover effect
     * post message field
     * view memberList
+
 The following will render content in Thread Details
 * `/*/messages/:id`
-  * comments
+  * thread-nested messages
