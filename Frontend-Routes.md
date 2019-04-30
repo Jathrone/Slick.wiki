@@ -8,7 +8,7 @@ The following will render content in Channel Details
 
 * `/` 
   * All Threads
-* `/channels/:id` or `/direct_messages/:id`
+* `/channels/:channelId` or `/direct_messages/:dmId`
   * Channel of Direct Message details, including:
     * messages (pagination)
     * stars on messages/starring hover effect
@@ -17,5 +17,5 @@ The following will render content in Channel Details
     * view memberList
 
 The following will render content in Thread Details
-* `/*/messages/:id`
+* `/*/messages/:messageId`
   * thread-nested messages
