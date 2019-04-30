@@ -8,6 +8,7 @@
 ### users
 * `GET /api/users/:id` see details on user
 * `DELETE /api/users/:id` delete account
+* `PATCH /api/users/:id` edit account
 * `POST /api/users` create new user
 ### session
 * `POST /api/session` - log in
