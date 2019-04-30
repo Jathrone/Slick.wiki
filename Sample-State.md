@@ -3,16 +3,19 @@
   entities: {
     channels: {
       1: {
+        creatorId: 11,
         id: 1,
         name: "the future is wild",
         isMuted: false
       },
       2: {
+        creatorId: 11,
         id: 2,
         name: "announcements",
         isMuted: true
       },
       3: {
+        creatorId: 11,
         id: 3,
         name: "journal club",
         isMuted: false
@@ -20,11 +23,13 @@
     },
     directMessages: {
       11: {
+        creatorId: 11,
         id: 11,
         username: "cloudnine",
         isMuted: false    
       },
       25: {
+        creatorId: 25,
         id: 25,
         username: "OnePunchMan",
         isMuted: false
