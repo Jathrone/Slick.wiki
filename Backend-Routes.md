@@ -20,7 +20,7 @@
 * `DELETE /api/channels/:id` delete channel
 ### messages
 * `GET /api/messages/:id/messages` (for thread messages; other messages should load with corresponding channels and direct messages)
-* `CREATE /api/channels(direct_messages)/:id/messages` create new message
+* `POST /api/channels(direct_messages)/:id/messages` create new message
 * `EDIT /api/messages/:id` edit message
 * `DELETE /api/messages/:id` delete message
 ### reacts
