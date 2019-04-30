@@ -4,7 +4,6 @@
 ### workspaces
 * `GET /api/workspaces/:id` get workspace details 
 * `POST /api/workspaces` create new workspace
-* `DELETE /api/workspaces/:id` delete workspace
 ### users
 * `GET /api/users/:id` see details on user
 * `PATCH /api/users/:id` edit account
