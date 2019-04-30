@@ -16,6 +16,8 @@
 | `creator_id`  | integer  | not null, indexed |
 | `created_at`  | datetime  | not null  |
 | `updated_at`  | datetime  | not null  |
+* `creator_id` references `users`
+* index on `creator_id`
 
 ### `direct_message_participants`
 | column name  | datatype  | details  |
@@ -26,6 +28,10 @@
 | `is_muted`  | boolean  | not null |
 | `created_at`  | datetime  | not null  |
 | `updated_at`  | datetime  | not null  |
+* `participant_id` references `users`
+* `direct_message_id` references `direct_messages`
+* index on `[participant_id, direct_message_id], unique: true`
+* index on `direct_message_id`
 
 ### `channels`
 | column name  | datatype  | details  |
@@ -35,6 +41,8 @@
 | `name`  | string  | not null |
 | `created_at`  | datetime  | not null  |
 | `updated_at`  | datetime  | not null  |
+* `creator_id` references `users`
+* index on `creator_id`
 
 ### `channel_subscribers`
 | column name  | datatype  | details  |
@@ -45,6 +53,10 @@
 | `is_muted`  | boolean  | not null |
 | `created_at`  | datetime  | not null  |
 | `updated_at`  | datetime  | not null  |
+* `subscriber_id` references `users`
+* `channel_id` references `channels`
+* index on `[subscriber_id, channel_id], unique: true`
+* index on `channel_id`
 
 ### `messages`
 | column name  | datatype  | details  |
@@ -56,3 +68,7 @@
 | `body`  | text  | not null  |
 | `created_at`  | datetime  | not null  |
 | `updated_at`  | datetime  | not null  |
+* `sender_id` references `users`
+* `parent_container_id` hold polymorphic references to `direct_messages, channels, messages`
+* index on `sender_id`
+* index on `parent_container_id`
