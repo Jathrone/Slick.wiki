@@ -2,20 +2,21 @@
   * App
     * Nav Bar
     * Channel Details
-    * Thread Details
+    * Side Content Details
 
 The following will render content in Channel Details
 
-* `/` 
-  * All Threads
+* `/` redirects to `/channels/:channelId` where channelId is the first channel id available.
+  * Renders Nav Bar
+
 * `/channels/:channelId` or `/direct_messages/:dmId`
   * Channel of Direct Message details, including:
     * messages (pagination)
-    * stars on messages/starring hover effect
-    * reacts on messages/react hover effect
     * post message field
     * view memberList
 
-The following will render content in Thread Details
+The following will render content in Side Content Details
 * `/*/messages/:messageId`
   * thread-nested messages
+*`/*/details`
+  * renders channel members list
