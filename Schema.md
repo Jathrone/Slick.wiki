@@ -2,7 +2,8 @@
 | column_name  | datatype  | details  |
 |---|---|---|
 | `id`  | integer  | not null, primary key  |
-| `creator_email`  | string  | not null, indexed, unique  |
+| `name`  | string  | not null |
+| `creator_email`  | string  | not null |
 | `created_at`  | datetime  | not null  |
 | `updated_at`  | datetime  | not null  |
 
