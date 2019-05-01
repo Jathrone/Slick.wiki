@@ -24,14 +24,12 @@
     directMessages: {
       11: {
         creatorId: 11,
-        id: 11,
-        username: "cloudnine",
+        id: 1,
         isMuted: false    
       },
       25: {
         creatorId: 25,
-        id: 25,
-        username: "OnePunchMan",
+        id: 2,
         isMuted: false
       }
     },
@@ -51,6 +49,14 @@
         parentContainerId: 1,
         createdAt: 2019-01-01-12:12:25,
         body: "no way man you too?!?"
+      }
+    },
+    users: {
+      25: {
+        id: 25,
+        workspace_id: 1,
+        display_name: "Jathrone",
+        email: "jason.li.feed@gmail.com"
       }
     }
   },
