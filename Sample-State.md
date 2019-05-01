@@ -1,6 +1,13 @@
 ```javascript
 {
   entities: {
+    workspaces: {
+      1: {
+        id: 1,
+        name: Wikipedia,
+        creator_email:  "jason.li.feed@gmail.com"
+      }
+    },
     channels: {
       1: {
         creatorId: 11,
