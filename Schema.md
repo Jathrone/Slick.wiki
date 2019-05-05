@@ -27,11 +27,8 @@
 | column_name  | datatype  | details  |
 |---|---|---|
 | `id`  | integer  | not null, primary key  |
-| `creator_id`  | integer  | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null  |
 | `updated_at`  | datetime  | not null  |
-* `creator_id` references `users`
-* index on `creator_id`
 
 ### `direct_message_participants`
 | column name  | datatype  | details  |
@@ -54,7 +51,7 @@
 | `creator_id`  | integer  | not null, indexed, foreign key |
 | `name`  | string  | not null |
 | `topic`  | string  |  |
-| `purpose`  | string  |  |
+| `purpose`  | text  |  |
 | `created_at`  | datetime  | not null  |
 | `updated_at`  | datetime  | not null  |
 * `creator_id` references `users`
