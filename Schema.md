@@ -53,6 +53,8 @@
 | `id`  | integer  | not null, primary key  |
 | `creator_id`  | integer  | not null, indexed, foreign key |
 | `name`  | string  | not null |
+| `topic`  | string  |  |
+| `purpose`  | string  |  |
 | `created_at`  | datetime  | not null  |
 | `updated_at`  | datetime  | not null  |
 * `creator_id` references `users`
