@@ -1,7 +1,7 @@
 Welcome to the Slick wiki!
 
 # Slick Design Documents
-[Slick Live](https://github.com/Jathrone/Slick)
+[Slick Live](https://slick-apps.herokuapp.com/)
 * [backend routes](https://github.com/Jathrone/Slick/wiki/Backend-Routes)
 * [frontend routes](https://github.com/Jathrone/Slick/wiki/Frontend-Routes)
 * [MVP list](https://github.com/Jathrone/Slick/wiki/MVP-List)
